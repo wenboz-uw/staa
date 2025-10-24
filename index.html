@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>STAA: Seattle Tsinghua Alumni Association</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <img src="images/tsinghua_logo.png" alt="Tsinghua University Logo">
+                <h1 data-en="Seattle Tsinghua Alumni Association" data-zh="西雅图清华校友会">Seattle Tsinghua Alumni Association</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" data-en="Home" data-zh="首页">Home</a></li>
+                <li><a href="events.html" data-en="Events" data-zh="活动">Events</a></li>
+                <li><a href="about.html" data-en="About" data-zh="关于我们">About</a></li>
+                <li><button id="lang-toggle" class="lang-btn">中文</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-carousel">
+                <div class="carousel-slide active" style="background-image: linear-gradient(rgba(114, 47, 55, 0.7), rgba(139, 74, 82, 0.7)), url('images/seattle-skyline.jpg')"></div>
+                <div class="carousel-slide" style="background-image: linear-gradient(rgba(114, 47, 55, 0.7), rgba(139, 74, 82, 0.7)), url('images/image4.jpg')"></div>
+                <div class="carousel-slide" style="background-image: linear-gradient(rgba(114, 47, 55, 0.7), rgba(139, 74, 82, 0.7)), url('images/image6.jpeg')"></div>
+                <div class="carousel-slide" style="background-image: linear-gradient(rgba(114, 47, 55, 0.7), rgba(139, 74, 82, 0.7)), url('images/image10.jpeg')"></div>
+            </div>
+            <div class="carousel-nav">
+                <button class="carousel-btn prev" onclick="changeSlide(-1)">‹</button>
+                <button class="carousel-btn next" onclick="changeSlide(1)">›</button>
+            </div>
+            <div class="hero-content">
+                <h2 data-en="Welcome to Seattle Tsinghua Alumni Association" data-zh="欢迎来到西雅图清华校友会">Welcome to Seattle Tsinghua Alumni Association</h2>
+                <p data-en="Self-Discipline and Social Commitment" data-zh="自强不息，厚德载物">Self-Discipline and Social Commitment</p>
+                <button class="cta-button" onclick="window.location.href='about.html'" data-en="Learn More" data-zh="了解更多">Learn More</button>
+            </div>
+        </section>
+
+        <section class="event-highlights page-section">
+            <div class="container">
+                <h2 data-en="Upcoming Events" data-zh="即将举行的活动">Upcoming Events</h2>
+                <div class="highlights-grid">
+                    <div class="highlight-card">
+                        <img src="images/lunar-new-year.jpg" alt="Spring Festival Gala">
+                        <div class="highlight-content">
+                            <h3 data-en="Spring Festival Gala 2025" data-zh="2025年春节联欢晚会">Spring Festival Gala 2025</h3>
+                            <p class="event-date" data-en="Jan 2025" data-zh="2025年1月">Jan 2025</p>
+                            <p data-en="Join us for our grandest celebration with traditional performances and cultural activities." data-zh="加入我们最盛大的庆祝活动，包括传统表演和文化活动。">Join us for our grandest celebration with traditional performances and cultural activities.</p>
+                            <button class="highlight-register-btn" data-en="Register" data-zh="注册">Register</button>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <img src="images/image8.jpg" alt="Career Workshop">
+                        <div class="highlight-content">
+                            <h3 data-en="Career Development & AI Workshop" data-zh="职业发展与AI研讨会">Career Development & AI Workshop</h3>
+                            <p class="event-date" data-en="Feb 2025" data-zh="2025年2月">Feb 2025</p>
+                            <p data-en="Learn about AI trends and enhance your career prospects with industry experts." data-zh="了解AI趋势，与行业专家一起提升您的职业前景。">Learn about AI trends and enhance your career prospects with industry experts.</p>
+                        </div>
+                    </div>
+                    <div class="highlight-card">
+                        <img src="images/image5.jpg" alt="Cherry Blossom">
+                        <div class="highlight-content">
+                            <h3 data-en="Spring Cherry Blossom Viewing" data-zh="春季赏樱">Spring Cherry Blossom Viewing</h3>
+                            <p class="event-date" data-en="Mar 2025" data-zh="2025年3月">Mar 2025</p>
+                            <p data-en="Family-friendly outing for cherry blossom viewing and photography at UW Quad." data-zh="适合全家的华盛顿大学四方院赏樱和摄影活动。">Family-friendly outing for cherry blossom viewing and photography at UW Quad.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="events-cta">
+                    <button class="cta-button" onclick="window.location.href='events.html'" data-en="View All Events" data-zh="查看所有活动">View All Events</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="members page-section">
+            <div class="container">
+                <h2 data-en="Our Community" data-zh="我们的社区">Our Community</h2>
+                <p class="community-description" data-en="Connecting Tsinghua graduates in Washington State, home to major tech companies and exceptional opportunities." data-zh="连接华盛顿州的清华毕业生，这里是大型科技企业总部和卓越机会的所在地。">Connecting Tsinghua graduates in Washington State, home to major tech companies and exceptional opportunities.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <h3>1000+</h3>
+                        <p data-en="Active Members" data-zh="活跃会员">Active Members</p>
+                    </div>
+                    <div class="stat">
+                        <h3>20+</h3>
+                        <p data-en="Years of Service" data-zh="服务年数">Years of Service</p>
+                    </div>
+                    <div class="stat">
+                        <h3>2005</h3>
+                        <p data-en="Founded" data-zh="成立年份">Founded</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sponsors page-section">
+            <div class="container">
+                <h2 data-en="Our Sponsors" data-zh="我们的赞助商">Our Sponsors</h2>
+                
+                <div class="sponsors-logos">
+                    <img src="images/logos/microsoft-logo.png" alt="Microsoft" class="sponsor-logo">
+                    <img src="images/logos/amazon-logo.png" alt="Amazon" class="sponsor-logo">
+                    <img src="images/logos/google-logo.png" alt="Google" class="sponsor-logo">
+                    <img src="images/logos/meta-logo.png" alt="Meta" class="sponsor-logo">
+                    <img src="images/logos/boeing-logo.png" alt="Boeing" class="sponsor-logo">
+                    <img src="images/logos/starbucks-logo.png" alt="Starbucks" class="sponsor-logo">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p data-en="© 2024 Seattle Tsinghua Alumni Association. All rights reserved." data-zh="© 2024 西雅图清华校友会。保留所有权利。">&copy; 2024 Seattle Tsinghua Alumni Association. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
