@@ -201,7 +201,7 @@ main {
     z-index: 2;
     position: relative;
     padding: 2rem;
-    max-width: 800px;
+    max-width: 1000px;
     text-align: center;
     margin: 0 auto;
 }
@@ -1101,6 +1101,61 @@ main {
 .sponsor-logo:hover {
     opacity: 1;
     filter: grayscale(0%);
+}
+
+/* Styles for embedded "What We Do" inside the mission section */
+.what-we-do {
+    margin-top: 1.5rem;
+    padding: 1.25rem;
+    background: var(--gradient-secondary);
+    border-left: 4px solid var(--tsinghua-purple);
+    border-radius: 8px;
+    box-shadow: var(--shadow-light);
+    color: #374151;
+}
+
+.what-we-do h3 {
+    margin: 0 0 0.75rem 0;
+    color: var(--tsinghua-purple);
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.what-we-do-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 0.75rem;
+}
+
+.what-we-do-item {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+}
+
+.check-icon {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--tsinghua-purple);
+    color: white;
+    border-radius: 50%;
+    box-shadow: var(--shadow-light);
+}
+
+.what-we-do-item .text {
+    color: #4a5568;
+}
+
+@media (min-width: 900px) {
+    .what-we-do-list {
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
 /* Footer */
